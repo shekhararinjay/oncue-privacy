@@ -1,6 +1,6 @@
 # On Cue — Privacy Policy
 
-Last updated: 11 December 2026
+Last updated: 21 December 2026
 
 On Cue ("the app") is made by Arinjay Shekhar ("we", "us"). This policy explains what happens to your information when you use the app.
 
@@ -34,7 +34,7 @@ The app asks for a permission only when you first use the feature that needs it.
 
 ## Sharing and backups
 
-You can share scenes or make a backup file (a `.oncue` file, which can include your recordings and notes). The app creates the file on your phone and hands it to the system share sheet. It leaves your phone only if you pick where it goes (for example AirDrop, Messages, Files or iCloud Drive). The app itself makes no network calls and never uploads these files. Backups do not include self-tape videos. Restoring a backup with "Replace everything" deletes the self-tape videos on that phone.
+You can share scenes or make a backup file (a `.oncue` file, which can include your recordings and notes). The app creates the file on your phone and hands it to the system share sheet. It leaves your phone only if you pick where it goes (for example AirDrop, Messages, Files or iCloud Drive). The app itself never uploads these files. Backups do not include self-tape videos. Restoring a backup with "Replace everything" deletes the self-tape videos on that phone.
 
 ## Speech recognition and voices
 
@@ -43,6 +43,10 @@ The app uses the speech recognition and text-to-speech that are built into your 
 - Google: https://policies.google.com/privacy
 
 We do not receive this audio or text.
+
+### Natural voices (optional download)
+
+If you choose a natural voice for a character, the app asks to download the voices once (about 90 MB). They come from Hugging Face, a website that hosts such files. Like any website you visit, Hugging Face can see your internet (IP) address during the download: https://huggingface.co/privacy. The app sends it nothing else. After the download, natural voices are made on your phone, without internet. Your scripts never leave your phone for this.
 
 ## Data we collect
 
